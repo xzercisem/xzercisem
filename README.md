@@ -1,2 +1,2 @@
 Xzercisem
-![](banner.gif)
+![](banner_zxercism.gif)
