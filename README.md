@@ -1,1 +1,1 @@
-![](banner.jpg)
+![](banner_s.gif)
