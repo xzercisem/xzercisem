@@ -1,2 +1,1 @@
-Xzercisem  
-![](banner_xzercism.gif)
+![](banner.jpg)
